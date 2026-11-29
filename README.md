@@ -14,11 +14,11 @@ x install ImageMagick
 
 ## Code insight
 
-Total: **533,490** lines of code across **826** files in the top 5 languages.
+Total: **534,479** lines of code across **826** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 371,435 | 107,583 | 27,210 | 287 |
+| C | 372,424 | 107,698 | 27,254 | 287 |
 | Html | 51,648 | 1,381 | 4,165 | 70 |
 | Autoconf | 33,779 | 6,772 | 4,352 | 49 |
 | CHeader | 30,218 | 8,531 | 6,482 | 365 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,960 · **Forks**: 1,718 · **Open issues**: 3,666 · **Contributors**: 229
+- **Stars**: 17,963 · **Forks**: 1,718 · **Open issues**: 3,666 · **Contributors**: 230
 
 ## Totals (cumulative)
 
-- **Releases**: 286 · **Merged PRs**: 545 · **Open PRs**: 25 · **Closed issues**: 3485 · **Open issues**: 181 · **Commits**: 25377
+- **Releases**: 286 · **Merged PRs**: 546 · **Open PRs**: 24 · **Closed issues**: 3485 · **Open issues**: 181 · **Commits**: 25406
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 22 | 15 | 22 | 18 | 141 |
-| last60d | 2026-09-29 | 4 | 45 | 16 | 50 | 32 | 223 |
-| 90d | 2026-08-30 | 6 | 78 | 17 | 57 | 38 | 292 |
-| last180d | 2026-06-01 | 12 | 129 | 19 | 89 | 66 | 459 |
-| 360d | 2025-12-03 | 26 | 193 | 22 | 171 | 112 | 797 |
-| last720d | 2024-12-08 | 39 | 220 | 22 | 407 | 151 | 2853 |
+| 30d | 2026-10-30 | 2 | 23 | 14 | 20 | 18 | 114 |
+| last60d | 2026-09-30 | 4 | 46 | 15 | 50 | 32 | 200 |
+| 90d | 2026-08-31 | 6 | 79 | 16 | 57 | 37 | 273 |
+| last180d | 2026-06-02 | 12 | 128 | 18 | 89 | 66 | 452 |
+| 360d | 2025-12-04 | 26 | 194 | 21 | 171 | 111 | 793 |
+| last720d | 2024-12-09 | 39 | 221 | 21 | 407 | 151 | 2881 |
 
 ## Release assets
 
@@ -171,4 +171,4 @@ Install metadata for ImageMagick lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:58:02Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:13:24Z._
