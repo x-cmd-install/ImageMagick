@@ -14,14 +14,14 @@ x install ImageMagick
 
 ## Code insight
 
-Total: **536,431** lines of code across **826** files in the top 5 languages.
+Total: **537,294** lines of code across **826** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 374,272 | 107,990 | 27,347 | 287 |
+| C | 375,052 | 108,330 | 27,390 | 287 |
 | Html | 51,648 | 1,381 | 4,165 | 70 |
-| Autoconf | 33,779 | 6,772 | 4,352 | 49 |
-| CHeader | 30,318 | 8,597 | 6,484 | 365 |
+| Autoconf | 33,780 | 6,772 | 4,352 | 49 |
+| CHeader | 30,400 | 8,630 | 6,493 | 365 |
 | Cpp | 16,118 | 1,516 | 2,907 | 55 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `7.1.2-36` (2026-11-16)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 92
 
 ## Popularity
 
-- **Stars**: 17,998 · **Forks**: 1,729 · **Open issues**: 3,666 · **Contributors**: 232
+- **Stars**: 18,009 · **Forks**: 1,731 · **Open issues**: 3,669 · **Contributors**: 233
 
 ## Totals (cumulative)
 
-- **Releases**: 286 · **Merged PRs**: 551 · **Open PRs**: 31 · **Closed issues**: 3484 · **Open issues**: 182 · **Commits**: 25486
+- **Releases**: 286 · **Merged PRs**: 552 · **Open PRs**: 31 · **Closed issues**: 3485 · **Open issues**: 184 · **Commits**: 25564
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 21 | 21 | 14 | 15 | 120 |
-| last60d | 2026-10-05 | 4 | 44 | 22 | 46 | 30 | 206 |
-| 90d | 2026-09-05 | 5 | 76 | 23 | 56 | 37 | 279 |
-| last180d | 2026-06-07 | 11 | 133 | 25 | 87 | 66 | 458 |
-| 360d | 2025-12-09 | 25 | 199 | 28 | 170 | 112 | 799 |
-| last720d | 2024-12-14 | 39 | 226 | 28 | 402 | 152 | 2954 |
+| 30d | 2026-11-05 | 1 | 22 | 21 | 13 | 17 | 122 |
+| last60d | 2026-10-06 | 4 | 45 | 22 | 47 | 32 | 208 |
+| 90d | 2026-09-06 | 5 | 76 | 23 | 57 | 39 | 281 |
+| last180d | 2026-06-08 | 11 | 133 | 25 | 88 | 68 | 460 |
+| 360d | 2025-12-10 | 25 | 200 | 28 | 170 | 114 | 801 |
+| last720d | 2024-12-15 | 39 | 227 | 28 | 402 | 154 | 3031 |
 
 ## Release assets
 
@@ -171,4 +171,4 @@ Install metadata for ImageMagick lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:13:25Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:56:50Z._
